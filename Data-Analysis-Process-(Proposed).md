@@ -2,7 +2,7 @@
 1. Manually obtain & analyze sample or real data.
 2. Write harvester script to programmatically obtain real data, with documentation on method, frequency, status of agreement, etc. Harvester script(s) should get and normalize source data for feeding from this repository into a Traject+ Pipeline.
 3. Use analysis to document proposed mapping of harvested data to the DLME IR MAP, including requested normalizations.
-4. Attempt writing a Traject+ Mapping Config for the above mapping, using the existing patterns. Ticket any mappings or normalizations that aren't currently supported. Use the mapping config only for this first pass (i.e. don't try to write modules).
+4. Attempt writing a Traject+ Mapping Config for the above mapping, using the existing patterns. Ticket any mappings or normalizations that aren't currently supported. Use the mapping config only for this first pass (i.e. don't try to write modules). Consider need to write tests for mapping.
 5. Attempt running DLME application locally with above traject+ mappings being used, and analyze output to ticket any needed actions or questions on using the system.
 
 All of the above then feeds into the work cycle, when the development team can review the documentation (with the intended goals of the harvesting & mapping), the attempted configs, and the tickets, and work on pipeline issues that ease the process for staging and production.
